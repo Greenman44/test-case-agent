@@ -5,3 +5,4 @@ gradio==5.48.0
 pypdf==6.1.1
 unstructured==0.18.15
 python-dotenv==1.1.1
+groq==0.32.0
